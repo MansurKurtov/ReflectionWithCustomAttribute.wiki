@@ -7,18 +7,18 @@ A C# program has certain attributes which influence the behavior. An attribute i
 They are used for adding metadata, such as compiler instructions and other information as comments, descriptions, methods and classes to the program.
 
 The .NET framework contains a number of predefined attributes. The code to test the predefined attributes and act upon the values they contain is also added as a part of the runtime and the Software Development Kit (SDK).
-public class SowftwareEngenear : Attribute
-    {
-        public string Name { get; set; }
-        public int Age { get; set; }
-        public string Language { get; set; }
-        public SowftwareEngenear(string name, int age, string language)
-        {
-            Name = name;
-            Age = age;
-            Language = language;
-        }
-    }
+> public class SowftwareEngenear : Attribute
+>     {
+>         public string Name { get; set; }
+>         public int Age { get; set; }
+>         public string Language { get; set; }
+>         public SowftwareEngenear(string name, int age, string language)
+>         {
+>             Name = name;
+>             Age = age;
+>             Language = language;
+>         }
+>     }
 
 
 In C#, reflection is used to reflect all the information about a program. The programs make use of the reflection to get the class information at the runtime. They can also reflect the information about a program.
